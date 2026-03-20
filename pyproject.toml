@@ -1,0 +1,32 @@
+[project]
+name = "data-ninja"
+version = "3.0.0"
+description = "RevOps Salesforce Agent - Query, Match, Audit, Dedupe"
+requires-python = ">=3.10"
+dependencies = [
+    "ollama",
+    "pydantic",
+    "pandas",
+    "openpyxl",
+    "rapidfuzz",
+    "cleanco",
+    "tldextract",
+    "xlsxwriter",
+    "questionary",
+    "httpx",
+    "tqdm",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+    "pytest-cov",
+    "pytest-asyncio",
+]
+
+[tool.uv]
+dev-dependencies = [
+    "pytest",
+    "pytest-cov",
+    "pytest-asyncio",
+]

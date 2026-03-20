@@ -1,0 +1,11 @@
+ollama
+pydantic
+pandas
+openpyxl
+rapidfuzz
+cleanco
+tldextract
+xlsxwriter
+questionary
+httpx
+tqdm

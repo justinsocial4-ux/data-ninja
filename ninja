@@ -1,0 +1,8 @@
+#!/bin/bash
+# Data Ninja CLI Launcher
+# Run from anywhere: ninja
+
+NINJA_HOME="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+
+cd "$NINJA_HOME"
+uv run python scripts/run_data_ninja.py "$@"

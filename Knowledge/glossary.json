@@ -1,0 +1,31 @@
+{
+  "entries": [
+    {
+      "term": "open pipeline",
+      "object": "Opportunity",
+      "field_api_name": "Amount",
+      "field_type": "Currency",
+      "filter": "IsClosed = false",
+      "synonyms": ["active deals", "current funnel", "open opps"],
+      "description": "Sum of open opportunity amounts"
+    },
+    {
+      "term": "closed deals",
+      "object": "Opportunity",
+      "field_api_name": "Amount",
+      "field_type": "Currency",
+      "filter": "IsWon = true AND CloseDate = THIS_FISCAL_YEAR",
+      "synonyms": ["won deals", "bookings", "closed won"],
+      "description": "Deals closed-won in current fiscal year"
+    },
+    {
+      "term": "annual revenue",
+      "object": "Account",
+      "field_api_name": "AnnualRevenue",
+      "field_type": "Currency",
+      "filter": null,
+      "synonyms": ["revenue", "account revenue"],
+      "description": "Standard Account annual revenue field"
+    }
+  ]
+}
